@@ -1,0 +1,4 @@
+proxmox_api_url  = "https://proxmox.example.com:8006/api2/json"
+proxmox_user     = "terraform@pve"
+proxmox_password = "your-password-here"
+proxmox_node     = "pve"
